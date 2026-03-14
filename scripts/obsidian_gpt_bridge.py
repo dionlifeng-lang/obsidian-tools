@@ -29,7 +29,10 @@ def require_env(name: str) -> str:
 
 def build_paths() -> tuple[Path, Path]:
     vault = Path(
-        os.environ.get("OBSIDIAN_VAULT_PATH", "/Users/hackdion/Documents/ObsidianVault")
+        os.environ.get(
+            "OBSIDIAN_VAULT_PATH",
+            "/Users/hackdion/Documents/obsidian-仓库/hackdion的知识库-obs",
+        )
     ).expanduser()
     prompt_rel = os.environ.get("OBSIDIAN_PROMPT_FILE", "00 Inbox/GPT Prompt.md")
     reply_rel = os.environ.get("OBSIDIAN_REPLY_FILE", "00 Inbox/GPT Reply.md")

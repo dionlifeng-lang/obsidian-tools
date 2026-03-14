@@ -1,30 +1,41 @@
-# Obsidian Bridge
+# Obsidian Tools
 
-This workspace contains a minimal bridge between an Obsidian vault and any OpenAI-compatible GPT provider.
+This repository stores the scripts, templates, and docs that support your Obsidian knowledge system.
 
-## What it does
+## What is in this repo
 
-- Uses `/Users/hackdion/Documents/ObsidianVault` as the shared workspace.
-- Reads a Markdown prompt note from the vault.
-- Sends it to an OpenAI-compatible chat completions endpoint.
-- Writes the response back into the vault as Markdown.
+- `scripts/`: automation scripts for working with your vault
+- `templates/`: note templates for projects, learning, and quick capture
+- `docs/`: workflow and setup documentation
+
+## Current Vault
+
+The active vault path is:
+
+`/Users/hackdion/Documents/obsidian-仓库/hackdion的知识库-obs`
+
+## Current Bridge
+
+The first script reads a Markdown prompt from the vault, sends it to an OpenAI-compatible API, and writes the reply back into the vault.
+
+- Prompt note:
+  `/Users/hackdion/Documents/obsidian-仓库/hackdion的知识库-obs/00 Inbox/GPT Prompt.md`
+- Reply note:
+  `/Users/hackdion/Documents/obsidian-仓库/hackdion的知识库-obs/00 Inbox/GPT Reply.md`
 
 ## Quick Start
 
-1. Copy `.env.example` to `.env`.
-2. Fill in your API endpoint, API key, and model.
-3. Edit the prompt note:
-   `/Users/hackdion/Documents/ObsidianVault/00 Inbox/GPT Prompt.md`
+1. Copy `.env.example` to `.env`
+2. Fill in your API endpoint, API key, and model
+3. Edit the prompt note in the vault
 4. Run:
 
 ```bash
 python3 scripts/obsidian_gpt_bridge.py
 ```
 
-The output note will be written to:
-`/Users/hackdion/Documents/ObsidianVault/00 Inbox/GPT Reply.md`
-
 ## Notes
 
-- This bridge targets OpenAI-compatible providers.
-- Obsidian does not need a plugin for this first version; the vault itself is the shared channel.
+- This repo is for tools, not for storing the vault itself.
+- The bridge targets OpenAI-compatible providers.
+- Obsidian does not need a plugin for this first version.
